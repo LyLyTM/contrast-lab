@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contrast-lab"
+version = "0.1.0"
+description = "Exact small-scale simulation of contrast modulation reversing two-speed motion detectors"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["contrast_lab"]
